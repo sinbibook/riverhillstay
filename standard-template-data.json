@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.47.0",
-    "generatedAt": "2026-11-30T08:04:16.092098795Z",
+    "version": "1.48.0",
+    "generatedAt": "2026-11-30T09:29:13.369284757Z",
     "templateType": "trip_e",
     "propertyId": "01a143ba-c49a-756e-b0c1-eb003d9028a5",
     "homepageId": "01a1ae31-6384-7b2d-bc9a-6213aeb17b45"
@@ -22,12 +22,12 @@
     "checkin": "15:00",
     "checkout": "11:00",
     "checkInOutInfo": "[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 22시 00분\n※ 22시 이후 체크인 시 사전 문의 바랍니다.",
-    "usageGuide": "[공지사항]\n- 애견동반 불가\n- 픽업 불가\n\n[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 22시 00분\n※ 22시 이후 체크인 시 사전 문의 바랍니다.\n\n[인원추가정보]\n[연령기준]\n- 성인: 8세 이상\n- 아동: 24개월 이상~8세 미만\n- 유아: 24개월 미만\n\n[추가요금]\n- 결제방법: 후결제(현장결제)\n\n[개별바베큐]\n- 이용 객실: 전 객실\n- 이용 장소: 야외\n- 바베큐 형태: 숯불, 그릴\n- 제공 구성: 그릴, 참나무, 참숯\n- 이용 요금: 20,000원(1박기준/현장결제)\n※ 인원기준, 인원추가금액 없음\n※ 신청 시간: ~20:00 (당일예약필수)\n- 준비 소요시간: 30분 이내\n- 이용 시간: ~ 22:00\n- 우천 시 이용 불가\n\n[불멍]\n- 이용 객실: 전 객실\n- 운영 기간: 4계절\n※ 산불 조심기간: 11/1~12/15, 2/1~5/15\n- 이용 장소: 마당\n- 제공 구성: 장작\n- 이용 요금: 무료\n- 신청 시간: ~23:00\n- 이용 시간: ~23:00\n- 우천 시: 이용 불가\n\n[편의 및 주변 시설]\n- 와이파이 보유\n- 넷플릭스 이용 가능\n※ 개인 아이디 필수\n- 여름에 텃밭 채소 직접 수확 체험 가능\n\n[주변 관광지]\n- 숙소 바로 앞 연곡천\n- 연곡해변 차량 5분\n- 주문진 수산시장 차량 7분\n- 주문진 BTS정류장\n- 주문진 서돌 아들바위\n- 주문진 도깨비 촬영지\n- 강릉 중앙시장 차량 20분\n- 오죽헌 차량 10분\n- 소금강 온천(숙소입구)\n\n[주차장]\n- 주차장: 보유\n- 이용요금: 무료\n- 주차 대수: 20대\n- 위치: 펜션 바로 앞\n- 전기차 충전 이용 불가",
+    "usageGuide": "- 애견동반 불가\n- 픽업 불가\n\n[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 22시 00분\n※ 22시 이후 체크인 시 사전 문의 바랍니다.\n\n[인원추가정보]\n[연령기준]\n- 성인: 8세 이상\n- 아동: 24개월 이상~8세 미만\n- 유아: 24개월 미만\n\n[추가 요금]\n- 전객실\n- 요금: 성인 1인 20,000원, 아동 1인 20,000원, 유아 무료\n(1박기준/현장결제)\n\n[개별바베큐]\n- 이용 객실: 전 객실\n- 이용 장소: 야외\n- 바베큐 형태: 숯불, 그릴\n- 제공 구성: 그릴, 참나무, 참숯\n- 이용 요금: 20,000원(1박기준/현장결제)\n※ 인원기준, 인원추가금액 없음\n※ 신청 시간: ~20:00 (당일예약필수)\n- 준비 소요시간: 30분 이내\n- 이용 시간: ~ 22:00\n- 우천 시 이용 불가\n\n[불멍]\n- 이용 객실: 전 객실\n- 운영 기간: 4계절\n※ 산불 조심기간: 11/1~12/15, 2/1~5/15\n- 이용 장소: 마당\n- 제공 구성: 장작\n- 이용 요금: 무료\n- 신청 시간: ~23:00\n- 이용 시간: ~23:00\n- 우천 시: 이용 불가\n\n[편의 및 주변 시설]\n- 와이파이 보유\n- 넷플릭스 이용 가능\n※ 개인 아이디 필수\n- 여름에 텃밭 채소 직접 수확 체험 가능\n\n[주변 관광지]\n- 숙소 바로 앞 연곡천\n- 연곡해변 차량 5분\n- 주문진 수산시장 차량 7분\n- 주문진 BTS정류장\n- 주문진 서돌 아들바위\n- 주문진 도깨비 촬영지\n- 강릉 중앙시장 차량 20분\n- 오죽헌 차량 10분\n- 소금강 온천(숙소입구)\n\n[주차장]\n- 주차장: 보유\n- 이용요금: 무료\n- 주차 대수: 20대\n- 위치: 펜션 바로 앞\n- 전기차 충전 이용 불가",
     "reservationGuide": "- 애견동반 불가\n- 픽업 불가",
     "province": "도/시",
     "city": "시/군/구",
     "domain": "riverhillstay.kr",
-    "realtimeBookingId": "https://www.bookingplay.co.kr/booking/1/13623",
+    "realtimeBookingId": "https://booking.naver.com/booking/3/bizes/1776282",
     "ybsId": "81799",
     "tripPropertyId": "13623",
     "partnerType": "distributor_b",
@@ -313,7 +313,7 @@
           {
             "id": "01a1af8d-a511-7d7c-9acc-3abfa8554960",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/11/06/P3qUWFcS4xmj.jpg",
-            "sortOrder": 1,
+            "sortOrder": 0,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -323,7 +323,7 @@
           {
             "id": "01a1af8d-a511-7ef8-9701-23e8cae55fb6",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/11/06/MFrdeuvN4ZEW.jpg",
-            "sortOrder": 2,
+            "sortOrder": 0,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -331,7 +331,7 @@
           {
             "id": "01a1af8d-a512-7192-9a41-f31647d1dbee",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/11/06/lsERuqd4JKx0.jpg",
-            "sortOrder": 3,
+            "sortOrder": 1,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -339,7 +339,7 @@
           {
             "id": "01a1af8d-a512-73e8-9be8-9627bfe78b14",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/11/06/MGyJCqdfXHIR.jpg",
-            "sortOrder": 4,
+            "sortOrder": 2,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -347,7 +347,7 @@
           {
             "id": "01a1af8d-a512-7494-a3c6-37f0b2121f9d",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/11/06/X0gx6HBc4YwG.jpg",
-            "sortOrder": 5,
+            "sortOrder": 3,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -355,7 +355,7 @@
           {
             "id": "01a1af8d-a512-77c9-9cad-90d03d8aa7f2",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/11/06/HvLdjElbJKRn.jpg",
-            "sortOrder": 6,
+            "sortOrder": 4,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -363,7 +363,7 @@
           {
             "id": "01a1af8d-a512-7df7-877d-e5380ead84b4",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/11/06/UqysOodYIxp3.jpg",
-            "sortOrder": 7,
+            "sortOrder": 5,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -371,7 +371,7 @@
           {
             "id": "01a1af8d-a513-724d-96f0-de4d4f431a6f",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/11/06/dmnkx9jKvsoF.jpg",
-            "sortOrder": 8,
+            "sortOrder": 6,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -379,7 +379,7 @@
           {
             "id": "01a1af8d-a513-7691-9b43-daf2f32635ca",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/11/06/5QdC8v2ZhauB.jpg",
-            "sortOrder": 9,
+            "sortOrder": 7,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -387,7 +387,7 @@
           {
             "id": "01a1af8d-a513-79f8-8b27-15eeef52caaf",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/11/06/TtqV6apC0w9z.jpg",
-            "sortOrder": 10,
+            "sortOrder": 8,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -395,7 +395,7 @@
           {
             "id": "01a1af8d-a514-71ba-bb94-e6417a7998a7",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/11/06/MJRt3Ff8nxsB.jpg",
-            "sortOrder": 11,
+            "sortOrder": 9,
             "description": "",
             "isSelected": true,
             "blockId": null
